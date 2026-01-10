@@ -1,11 +1,12 @@
-package com.marketplace.product_service.model;
+package com.marketplace.product_service.domain.model;
 
 import lombok.Data;
 
 @Data
 public class Product {
     private Long id;
-    private String name;
+    private String title;
     private String description;
+    private String category;
     private Double price;
 }
