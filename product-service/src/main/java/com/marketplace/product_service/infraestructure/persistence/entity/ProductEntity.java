@@ -1,4 +1,4 @@
-package com.marketplace.product_service.infraestructure.repository;
+package com.marketplace.product_service.infraestructure.persistence.entity;
 
 import jakarta.persistence.Column;
 import jakarta.persistence.Entity;
@@ -17,11 +17,14 @@ public class ProductEntity {
     private Long id;
 
     @Column(nullable = false)
-    private String name;
+    private String title;
 
     @Column(length = 1000, nullable= false)
     private String description;
 
     @Column(nullable = false)
     private Double price;
+
+    @Column(nullable = false)
+    private String category;
 }
