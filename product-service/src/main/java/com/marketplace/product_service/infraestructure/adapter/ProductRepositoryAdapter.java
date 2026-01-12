@@ -6,7 +6,7 @@ import java.util.Optional;
 import org.springframework.stereotype.Component;
 
 import com.marketplace.product_service.domain.model.Product;
-import com.marketplace.product_service.domain.ports.ProductRepository;
+import com.marketplace.product_service.domain.ports.out.ProductRepository;
 import com.marketplace.product_service.infraestructure.external.fakestore.FakeStoreClient;
 import com.marketplace.product_service.rest.mapping.ProductMapper;
 
