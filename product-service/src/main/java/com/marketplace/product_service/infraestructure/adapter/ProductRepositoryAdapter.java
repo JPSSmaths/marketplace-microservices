@@ -1,6 +1,7 @@
 package com.marketplace.product_service.infraestructure.adapter;
 
 import java.util.List;
+import java.util.Optional;
 
 import org.springframework.stereotype.Component;
 
@@ -27,8 +28,13 @@ public class ProductRepositoryAdapter implements ProductRepository {
     }
 
     @Override
-    public Product findById(Long id) {
-        return this.productMapper.toDomain(this.fakeStoreClient.getProductById(id));
+    public Optional<Product> findById(Long id) {
+        try {
+            Product product = this.productMapper.toDomain(this.fakeStoreClient.getProductById(id));
+            return Optional.of(product);
+        } catch (Exception e) {
+            return Optional.empty();
+        }
     }
     
 }
