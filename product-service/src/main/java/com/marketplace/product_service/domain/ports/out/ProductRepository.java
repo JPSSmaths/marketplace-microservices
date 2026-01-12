@@ -1,4 +1,4 @@
-package com.marketplace.product_service.domain.ports;
+package com.marketplace.product_service.domain.ports.out;
 
 import java.util.List;
 import java.util.Optional;
