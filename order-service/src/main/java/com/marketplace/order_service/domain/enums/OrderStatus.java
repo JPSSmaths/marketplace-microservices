@@ -1,4 +1,4 @@
-package com.marketplace.order_service.domain.model.enums;
+package com.marketplace.order_service.domain.enums;
 
 public enum OrderStatus {
     CREATED,
